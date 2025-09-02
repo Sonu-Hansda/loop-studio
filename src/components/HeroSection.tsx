@@ -82,14 +82,6 @@ const HeroSection: React.FC = () => (
         </div>
       </motion.div>
     </div>
-
-    {/* ==== KEYFRAMES ==== */}
-    <style>{`
-      @keyframes twinkle {
-        0%   { opacity: 0.3; }
-        100% { opacity: 1; }
-      }
-    `}</style>
   </section>
 );
 
